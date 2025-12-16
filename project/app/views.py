@@ -45,3 +45,8 @@ class List(generics.ListCreateAPIView):
 class Detail(generics.RetrieveUpdateDestroyAPIView):
     queryset = Student.objects.all()
     serializer_class = StudentSerializer
+    
+    
+    
+    
+    
